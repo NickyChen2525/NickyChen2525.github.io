@@ -11,6 +11,10 @@ Hi. I'm a CyberSecurity Engineer. -> I work in Tokyo.<br>
     - Security Operation Center
     - Open Source Intelligence
     - Vulnerability Analyst
+<br>
+
+### CTF Writeup
+- [CTF Chall 1](./writeup/ctf_chall_1.md)
 
 ### CTF Challenges - Completed History
 - Ministry of Defense Cyber Security Contest 2025
@@ -19,6 +23,8 @@ Hi. I'm a CyberSecurity Engineer. -> I work in Tokyo.<br>
     - category : binary exploit, reverse engineering
 - SECCON Beginners CTF 2025
     - category : pwn
+- Full Weak Engineer CTF 2025
+    - category: pwn
 - picoMini by CMU-Africa
     - category : all
 - sendai ctf 2025
