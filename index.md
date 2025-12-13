@@ -36,5 +36,7 @@ Hi. I'm a CyberSecurity Engineer. -> I work in Tokyo.<br>
 <br>
 
 ### CTF Challenges - Upcoming!
+- SWIMMER OSINT CTF
+    - category : osint
 - Ministry of Defense Cyber Security Contest 2026
     - category : pwn, reverse engineering, web exploit
